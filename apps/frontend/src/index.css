@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  /* The Foundation: Pentelic Marble */
+  --color-marble: #E3E0D5;
+  
+  /* The Signature: Ethereal Violet (Your chosen color) */
+  --color-magic-violet: #9275ec;
+  
+  /* The Wood: Dark Mahogany */
+  --color-library-wood: #3E2723;
+  
+  /* The Metal: Antique Copper */
+  --color-copper: #B87333;
+  
+  /* The Neutral: Ancient Parchment */
+  --color-parchment: #F5F5DC;
+
+  /* Custom Typography for the Athenaeum vibe */
+  --font-serif: "Playfair Display", serif;
+  --font-display: "Cinzel", serif;
+}
+
+*::-webkit-scrollbar {
+  width: 14px !important;  
+  height: 14px !important;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent !important; 
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #912929 !important; /* Your custom color here */
+  border-radius: 0px !important;         /* Forces the square shape */
+  border: none !important;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #722020 !important; /* Slightly darker on hover */
+}
+
+/* 2. FOR FIREFOX ONLY */
+@supports (-moz-appearance: none) {
+  * {
+    scrollbar-width: auto;
+    scrollbar-color: #912929 transparent; /* Firefox renders this square by default */
+  }
+}
