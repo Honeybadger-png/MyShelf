@@ -35,7 +35,7 @@ describe("LoginUser Servce", ()=> {
     it("should not login with a wrong email or password", async()=> {
 
         mockCtx.prisma.user.findUnique.mockResolvedValue(mockUser);
-        mockCtx.prisma.user.verifyPassword.mockImplementation(async(inputPass,prismaPass)=>{
+        mockCtx.prisma.user.verifyPassword.mockImplementation(async(inputPass:string,prismaPass:string)=>{
             return inputPass === prismaPass;
         })
 
